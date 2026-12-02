@@ -1,301 +1,158 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Poornima Anamaneni Sayeeswaran | Forward Deployed AI Engineer</title>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        darkBg: '#0a0f1d',
-                        cardBg: '#131b2e',
-                        accentBlue: '#3b82f6',
-                        accentCyan: '#06b6d4',
-                    }
-                }
-            }
-        }
-    </script>
-    <!-- FontAwesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        .glass-card {
-            background: rgba(19, 27, 46, 0.75);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(59, 130, 246, 0.18);
-        }
-        .glass-card:hover {
-            border-color: rgba(59, 130, 246, 0.45);
-            box-shadow: 0 0 30px rgba(59, 130, 246, 0.15);
-        }
-        .gradient-text {
-            background: linear-gradient(135deg, #60a5fa 0%, #22d3ee 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F2F0E9">
+<meta name="description" content="Poornima Anamaneni Sayeeswaran — AI Engineer portfolio featuring agentic AI, applied AI, enterprise software engineering and analytics projects.">
+<title>Poornima Anamaneni Sayeeswaran | AI Engineer</title>
+<style>
+:root{--paper:#F2F0E9;--paper2:#E9E8DF;--white:#fff;--ink:#26352E;--muted:#626B61;--green:#354638;--green2:#52634D;--line:#D8D7CE;--dark:#283129;--dark2:#344035;--soft:#E7EBE2;--shadow:0 14px 40px rgba(35,48,38,.08);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--paper);line-height:1.6}a{color:inherit}button{font:inherit;cursor:pointer}.container{width:min(1120px,calc(100% - 44px));margin:auto}.topbar{position:sticky;top:0;z-index:20;background:rgba(242,240,233,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;font-size:23px;letter-spacing:-1.2px;text-decoration:none}.brand span{color:var(--green2)}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{font-size:12px;text-decoration:none;color:#536055;font-weight:700}.navlinks a:hover,.textlink:hover{color:#829174}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:1px solid var(--green);background:var(--green);color:white;padding:11px 16px;border-radius:4px;font-size:12px;font-weight:750}.btn.secondary{background:transparent;color:var(--green)}.eyebrow{font-size:10px;letter-spacing:1.7px;text-transform:uppercase;color:#68765f;font-weight:850}.hero{padding:72px 0 54px}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:54px;align-items:center}.hero h1{font-size:clamp(42px,6vw,70px);line-height:1.04;letter-spacing:-3.8px;margin:18px 0 20px;font-weight:790;max-width:720px}.hero h1 em{font-style:normal;color:#64745c}.hero .lead{font-size:16px;line-height:1.85;color:#596359;max-width:690px}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}.meta{font-size:10px;letter-spacing:1px;color:#697267;font-weight:750}.snapshot{background:var(--dark);color:#f6f5ef;padding:26px;border-radius:5px;box-shadow:var(--shadow)}.snapshot h2{font-size:23px;line-height:1.25;margin:10px 0 5px;letter-spacing:-.7px}.snapshot .role{color:#d1d9cb;font-size:13px}.snapshot-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 14px;margin:24px 0}.snapshot-grid strong{display:block;font-size:18px;color:#fff}.snapshot-grid span{display:block;font-size:10px;color:#bdc8b8}.focus{border-top:1px solid #536052;padding-top:17px}.focus span{display:inline-block;background:#3e4c3e;color:#e3e9dd;padding:6px 8px;margin:4px 3px 0 0;font-size:10px;border-radius:2px}.metrics{background:var(--paper2);border-block:1px solid var(--line)}.metric-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:22px 0}.metric{padding:0 22px;border-right:1px solid #cfcec4}.metric:first-child{padding-left:0}.metric:last-child{border:0}.metric strong{display:block;font-size:24px;letter-spacing:-1px;color:var(--green)}.metric span{font-size:11px;color:#687065}.section{padding:72px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:30px}.section h2{font-size:clamp(29px,4vw,43px);line-height:1.13;letter-spacing:-1.8px;margin:12px 0 0}.section-head p{max-width:390px;font-size:13px;color:var(--muted);line-height:1.8;margin:0}.experience-list{display:grid;gap:0}.experience-item{display:grid;grid-template-columns:190px 1fr;gap:28px;padding:25px 0;border-top:1px solid var(--line)}.date{font-size:10px;font-weight:850;letter-spacing:.6px;color:#6a795f}.experience-item h3{margin:0 0 4px;font-size:19px;letter-spacing:-.4px}.company{font-size:12px;color:#72796f;margin-bottom:12px}.experience-item ul{padding-left:18px;margin:0;color:#596359;font-size:12px;line-height:1.85}.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:13px}.tag{display:inline-block;background:#e5e8df;color:#465442;padding:5px 8px;font-size:10px;border-radius:2px}.projects-section{background:var(--dark);color:#f7f5ef;border:0}.projects-section .eyebrow{color:#bdc9b1}.projects-section .section-head p{color:#c0c9bc}.project-list{display:grid;gap:14px}.project{display:grid;grid-template-columns:.88fr 1.12fr;background:#303a31;border:1px solid #52604f}.project-info{padding:25px}.project-info h3{font-size:23px;line-height:1.2;margin:9px 0}.project-info p{font-size:12px;color:#d0d8cc;line-height:1.8}.project-type{font-size:9px;letter-spacing:1.3px;color:#c6d1bc;font-weight:850}.project-meta{font-size:10px;color:#c3cfba;margin-top:15px}.architecture{background:#202920;padding:24px;display:flex;flex-direction:column;justify-content:center;gap:7px}.architecture .arch-label{font-size:9px;letter-spacing:1.3px;color:#c0cbb5;font-weight:850;margin-bottom:8px}.node{padding:10px 12px;text-align:center;border:1px solid #687b62;background:#354336;color:#edf1e9;font-size:11px;border-radius:3px}.node.highlight{background:#53654e;border-color:#b9c9ac}.down{text-align:center;color:#c2d0b8;font-size:14px;line-height:1}.project-link{display:inline-block;color:#e0e9d8;font-size:11px;font-weight:750;margin-top:13px;text-decoration:underline;text-underline-offset:4px}.project-more{margin-top:24px;padding:20px;background:#202920;border:1px solid #52604f}.project-more h3{font-size:15px;margin:0 0 12px}.project-more-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.mini-project{border-top:1px solid #52604f;padding:11px 0}.mini-project strong{font-size:12px;color:#fff}.mini-project p{font-size:11px;color:#c0c9bc;margin:4px 0 0}.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.skill-card{background:#fff;border:1px solid #e0dfd6;padding:21px}.skill-card h3{font-size:15px;margin:0 0 8px}.skill-card p{font-size:12px;color:#626b61;line-height:1.8;margin:0}.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.edu-card{background:#fff;border:1px solid #e0dfd6;padding:25px}.edu-card h3{font-size:19px;margin:12px 0 5px}.edu-card p{font-size:12px;color:#626b61;line-height:1.8}.course-label{font-size:10px;font-weight:850;color:#68765f;letter-spacing:1px;margin:18px 0 8px}.contact{background:var(--dark);color:white;text-align:center;padding:60px 0}.contact .eyebrow{color:#c4d0b9}.contact h2{font-size:clamp(30px,4vw,44px);letter-spacing:-1.7px;margin:12px 0}.contact p{font-size:13px;color:#c5cec0}.contact .btn{margin:8px 4px}.contact .btn.secondary{color:#edf2e8;border-color:#8c9b83}.footer{padding:20px 0;background:#202820;color:#c1cbb9;font-size:10px}.footer .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+/* Welcome assistant */
+.chat-launch{position:fixed;right:22px;bottom:20px;z-index:40;border:0;border-radius:30px;background:var(--green);color:#fff;padding:13px 17px;font-size:11px;font-weight:800;box-shadow:0 8px 28px #17251940;display:none}.chat{position:fixed;max-height:calc(100dvh - 32px);right:22px;bottom:20px;width:min(300px,calc(100vw - 28px));z-index:41;background:#fff;border:1px solid #d8ddd3;border-radius:9px;box-shadow:0 18px 65px #1c291d35;overflow:hidden;transform:translateY(12px);opacity:0;pointer-events:none;transition:opacity .28s ease,transform .28s ease}.chat.welcome{width:min(340px,calc(100vw - 28px))}.chat.welcome .chat-body{height:105px;max-height:105px}.chat.welcome .chat-input,.chat.welcome .chat-note{display:none}.chat:not(.welcome) .chat-body{height:210px;max-height:calc(100dvh - 220px)}.quick [data-expand]{background:var(--green);color:white;border-color:var(--green)}.chat.open{opacity:1;transform:translateY(0);pointer-events:auto}.chat-head{background:var(--dark);color:white;padding:14px;display:flex;align-items:center;gap:10px}.bot-avatar{width:37px;height:37px;border-radius:50%;background:#63765b;display:grid;place-items:center;font-weight:850}.chat-head .status{font-size:10px;color:#c7d5bf}.chat-head button{margin-left:auto;background:none;border:0;color:white;font-size:21px}.chat-body{padding:12px;height:135px;overflow:auto;background:#fbfbf8}.bubble{background:#e9ede5;color:#354235;padding:11px 12px;border-radius:7px;margin:0 0 9px;font-size:11px;line-height:1.75;white-space:pre-wrap}.bubble.user{background:#354638;color:#fff;margin-left:35px}.quick{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 12px}.quick button{background:#fff;border:1px solid #cbd4c5;color:#465641;padding:7px 9px;border-radius:20px;font-size:10px}.chat-input{display:flex;gap:7px;padding:10px;border-top:1px solid #e5e8e0}.chat-input input{flex:1;min-width:0;border:1px solid #d9ded5;padding:10px;font-size:11px;border-radius:3px}.chat-input button{border:0;background:var(--green);color:#fff;padding:9px 13px;border-radius:3px;font-size:11px}.chat-note{font-size:9px;color:#8b9388;text-align:center;padding:0 10px 10px}
+@media(max-width:760px){.container{width:min(100% - 32px,600px)}.nav{height:auto;min-height:66px;flex-wrap:wrap;padding:12px 0}.navlinks{gap:12px;flex-wrap:wrap}.navlinks a{font-size:10px}.navcta{display:none}.hero{padding:45px 0}.hero-grid{grid-template-columns:1fr;gap:25px}.snapshot{max-width:500px}.metric-grid{grid-template-columns:1fr 1fr;gap:18px}.metric{padding:0;border:0}.section{padding:52px 0}.section-head{display:block}.section-head p{margin-top:12px}.experience-item{grid-template-columns:1fr;gap:8px}.project{grid-template-columns:1fr}.skills-grid,.edu-grid{grid-template-columns:1fr}.project-more-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.chat{transition:none}}
+
+/* Final Poornima AI expanded conversation layout */
+.chat:not(.welcome) {
+  width: min(380px, calc(100vw - 28px)) !important;
+  height: min(700px, calc(100dvh - 32px)) !important;
+  max-height: calc(100dvh - 32px) !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+.chat:not(.welcome) .chat-body {
+  flex: 1 1 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow-y: auto !important;
+  padding: 16px !important;
+  scrollbar-width: thin;
+}
+.chat:not(.welcome) .quick {
+  flex: 0 0 auto !important;
+  padding: 10px 12px !important;
+}
+.chat:not(.welcome) .chat-input,
+.chat:not(.welcome) .chat-note,
+.chat:not(.welcome) .chat-head {
+  flex-shrink: 0 !important;
+}
+
+</style>
 </head>
-<body class="bg-darkBg text-gray-100 font-sans antialiased selection:bg-blue-500 selection:text-white">
+<body>
+<header class="topbar"><div class="container nav">
+<a class="brand" href="#home">POORNIMA<span>.</span></a>
+<nav class="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a></nav>
+<a class="navcta" href="#contact">Let's connect ↗</a>
+</div></header>
+<main id="home">
+<section class="hero" id="about"><div class="container hero-grid">
+<div>
+<div class="eyebrow">AI ENGINEERING / APPLIED INTELLIGENCE / ENTERPRISE SYSTEMS</div>
+<h1>Building intelligent systems for <em>real-world</em> problems.</h1>
+<p class="lead">I'm Poornima Anamaneni Sayeeswaran, an AI Engineer with a foundation in enterprise software engineering and hands-on experience developing agentic workflows, retrieval systems and AI-powered applications. I bring 3+ years of enterprise experience to the way I build AI: with attention to integration, permissions, testing, traceability and practical business value.</p>
+<div class="hero-actions"><a class="btn" href="#projects">Explore my engineering work ↗</a><a class="btn secondary" href="mailto:as.pornima@gmail.com">Contact me</a></div>
+<div class="meta">3+ YEARS ENTERPRISE EXPERIENCE · M.S. ANALYTICS · ST. LOUIS, MISSOURI</div>
+</div>
+<aside class="snapshot">
+<div class="eyebrow" style="color:#c2cfb8">ENGINEERING PROFILE</div>
+<h2>Poornima Anamaneni Sayeeswaran</h2>
+<div class="role">AI Engineer · Applied AI · Agentic Systems</div>
+<div class="snapshot-grid">
+<div><strong>3+ years</strong><span>Enterprise engineering</span></div>
+<div><strong>M.S. Analytics</strong><span>Saint Louis University</span></div>
+<div><strong>Agentic AI</strong><span>LLM workflows and tools</span></div>
+<div><strong>St. Louis, MO</strong><span>United States</span></div>
+</div>
+<div class="focus"><div class="eyebrow" style="color:#c2cfb8">CORE ENGINEERING FOCUS</div><span>AI Agents</span><span>RAG Systems</span><span>Backend APIs</span><span>Enterprise Integration</span><span>AI Infrastructure</span></div>
+</aside>
+</div></section>
+<section class="metrics"><div class="container metric-grid">
+<div class="metric"><strong>3+ years</strong><span>Enterprise software engineering</span></div><div class="metric"><strong>25%</strong><span>Fewer recurring incidents</span></div><div class="metric"><strong>95%+</strong><span>Production SLA compliance</span></div><div class="metric"><strong>62%+</strong><span>Faster server rebuilds</span></div>
+</div></section>
+<section class="section" id="experience"><div class="container">
+<div class="section-head"><div><div class="eyebrow">01 / PROFESSIONAL EXPERIENCE</div><h2>Engineering experience with measurable impact.</h2></div><p>Enterprise application development, infrastructure automation, IT operations and analytics reporting.</p></div>
+<div class="experience-list">
+<article class="experience-item"><div class="date">JUN 2025 — DEC 2026</div><div><h3>IT Asset Management Student Worker</h3><div class="company">Saint Louis University · St. Louis, Missouri</div><ul><li>Configured Windows laptops and desktops, performed BIOS setup, and maintained hardware configuration records for 500+ IT devices, improving device allocation efficiency by 15%.</li><li>Developed Power BI and Excel dashboards to analyze hardware inventory and operational metrics, reducing audit preparation time by 25%.</li><li>Collaborated with IT engineering teams on troubleshooting, hardware validation and technical documentation, reducing reporting turnaround time by 10%.</li></ul><div class="tags"><span class="tag">Power BI</span><span class="tag">Excel</span><span class="tag">Windows</span><span class="tag">BIOS</span><span class="tag">IT Operations</span></div></div></article>
+<article class="experience-item"><div class="date">MAR 2021 — DEC 2024</div><div><h3>Associate Consultant — Enterprise Application Development</h3><div class="company">Wipro Limited · Chennai, India</div><ul><li>Developed and maintained enterprise insurance applications using Siebel CRM, JavaScript, SQL and PL/SQL.</li><li>Investigated production performance issues through log analysis, SQL debugging and root cause analysis, reducing recurring incidents by 25%.</li><li>Automated AWS infrastructure provisioning and recovery using Terraform and Jenkins, reducing server rebuild time from eight hours to under three hours.</li><li>Engineered REST API integrations using JSON, SQL and PL/SQL, validating data exchanges and resolving integration failures.</li><li>Monitored production applications and supported QA and engineering releases while maintaining 95%+ SLA compliance.</li></ul><div class="tags"><span class="tag">Siebel CRM</span><span class="tag">REST APIs</span><span class="tag">SQL / PL-SQL</span><span class="tag">AWS</span><span class="tag">Terraform</span><span class="tag">Jenkins</span><span class="tag">Kubernetes</span></div></div></article>
+</div></div></section>
+<section class="section projects-section" id="projects"><div class="container">
+<div class="section-head"><div><div class="eyebrow">02 / SELECTED ENGINEERING WORK</div><h2>Projects built around real engineering challenges.</h2></div><p>Explore the system design, technical stack and implementation focus behind each project.</p></div>
+<div class="project-list">
+<article class="project"><div class="project-info"><div class="project-type">01 / AGENTIC AI · ENTERPRISE FINANCE</div><h3>Northstar Finance Intelligence</h3><p>An enterprise finance AI agent for investigating blocked invoices, retrieving supporting evidence, generating explanations and routing decisions through controlled human approval.</p><div class="tags"><span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">MCP</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Ollama</span></div><div class="project-meta">ROLE ISOLATION · APPROVAL WORKFLOWS · AUDIT TRAILS · TESTING</div><a class="project-link" href="https://github.com/poornima1508/northstar-agentic-ai-platform" target="_blank" rel="noopener">View Northstar repository ↗</a></div><div class="architecture"><div class="arch-label">NORTHSTAR / AGENT WORKFLOW</div><div class="node">Invoice and purchase order evidence</div><div class="down">↓</div><div class="node">MCP tools and evidence retrieval</div><div class="down">↓</div><div class="node highlight">LangGraph investigation agent</div><div class="down">↓</div><div class="node">Role-based authorization and manager approval</div><div class="down">↓</div><div class="node">PostgreSQL audit events and traceability</div></div></article>
+<article class="project"><div class="project-info"><div class="project-type">02 / APPLIED AI · FORWARD DEPLOYED ENGINEERING</div><h3>FreshRoute Logistics Copilot</h3><p>A cold-chain operations copilot combining telemetry alerts, SOP retrieval and human review to support practical operational decisions.</p><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Streamlit</span><span class="tag">ChromaDB</span><span class="tag">RAG</span><span class="tag">Ollama</span><span class="tag">Docker</span></div><div class="project-meta">MONITOR · RETRIEVE · REVIEW</div><a class="project-link" href="https://github.com/poornima1508/cold-chain-logistics-fde-project" target="_blank" rel="noopener">View project repository ↗</a></div><div class="architecture"><div class="arch-label">FRESHROUTE / OPERATIONS COPILOT</div><div class="node">Cold-chain telemetry</div><div class="down">↓</div><div class="node">Alert detection and operational context</div><div class="down">↓</div><div class="node highlight">SOP retrieval and AI assistance</div><div class="down">↓</div><div class="node">Human review and operational action</div></div></article>
+<article class="project"><div class="project-info"><div class="project-type">03 / AI INFRASTRUCTURE · INFERENCE ENGINEERING</div><h3>InferScale</h3><p>An in-progress, zero-cost inference engineering project exploring model serving, latency, throughput and compute constraints. Performance results will be published only after validation.</p><div class="tags"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">Open-weight models</span><span class="tag">Benchmarking</span></div><div class="project-meta">SERVING · LATENCY · THROUGHPUT · RESOURCE TRADE-OFFS</div><a class="project-link" href="https://github.com/poornima1508" target="_blank" rel="noopener">Explore GitHub profile ↗</a></div><div class="architecture"><div class="arch-label">INFERSCALE / INFERENCE EXPERIMENT</div><div class="node">Open-weight model</div><div class="down">↓</div><div class="node">Inference configuration and serving</div><div class="down">↓</div><div class="node highlight">Workload and performance measurement</div><div class="down">↓</div><div class="node">Latency, throughput and resource analysis</div></div></article>
+</div>
+<div class="project-more"><h3>Additional projects</h3><div class="project-more-grid">
+<div class="mini-project"><strong>MedChurn Insights</strong><p>Predictive analytics and validation for synthetic Medicaid renewal data. 30,000 modeled episodes.</p><a class="project-link" href="https://github.com/poornima1508/MedChurn-Insights" target="_blank" rel="noopener">Repository ↗</a></div>
+<div class="mini-project"><strong>Enterprise Knowledge Assistant</strong><p>Document-grounded retrieval using embeddings, FAISS and local language models.</p><a class="project-link" href="https://github.com/poornima1508/enterprise-knowledge-assistant" target="_blank" rel="noopener">View repository ↗</a></div>
+<div class="mini-project"><strong>ClaimsPulse</strong><p>Healthcare claims analytics, provider risk, anomaly analysis and AI-assisted summaries.</p><a class="project-link" href="https://github.com/poornima1508/ClaimsPulse" target="_blank" rel="noopener">View repository ↗</a></div>
+<div class="mini-project"><strong>ResearchGPT</strong><p>Research discovery, semantic search and AI-assisted knowledge workflows.</p><a class="project-link" href="https://github.com/poornima1508/ResearchGPT" target="_blank" rel="noopener">View repository ↗</a></div>
+</div></div>
+</div></section>
+<section class="section" id="skills"><div class="container">
+<div class="section-head"><div><div class="eyebrow">03 / TECHNICAL EXPERTISE</div><h2>An engineering toolkit across the AI stack.</h2></div><p>Organized by capability and grounded in portfolio projects and professional experience.</p></div>
+<div class="skills-grid">
+<article class="skill-card"><h3>AI Agents and LLM Engineering</h3><p>Python, LangGraph, LangChain, MCP, FastMCP, agent orchestration, tool calling, Ollama, Qwen2, Qwen3, Llama, prompt engineering, human-in-the-loop workflows.</p></article>
+<article class="skill-card"><h3>Retrieval and Machine Learning</h3><p>RAG, FAISS, ChromaDB, embeddings, Sentence Transformers, Elasticsearch, Pyserini, reranking, Scikit-learn, PyTorch, Pandas, NumPy, model evaluation.</p></article>
+<article class="skill-card"><h3>Backend and Application Engineering</h3><p>FastAPI, REST APIs, JavaScript, TypeScript, Java, Pydantic, JSON, SQL, PL/SQL, PostgreSQL, Oracle, Siebel CRM.</p></article>
+<article class="skill-card"><h3>Cloud and Infrastructure</h3><p>AWS, EC2, S3, RDS, Terraform, Jenkins, Docker, Podman, Kubernetes, Git, GitHub, Bitbucket, CI/CD, monitoring.</p></article>
+<article class="skill-card"><h3>Analytics and Data</h3><p>Power BI, DAX, Tableau, Excel, Streamlit, data modeling, data validation, predictive analytics, reporting and visualization.</p></article>
+<article class="skill-card"><h3>Enterprise and FDE Engineering</h3><p>Requirements gathering, workflow mapping, systems integration, RBAC, audit logging, API testing, root cause analysis, incident management, UAT, stakeholder communication and technical documentation.</p></article>
+</div></div></section>
+<section class="section" id="education"><div class="container">
+<div class="section-head"><div><div class="eyebrow">04 / EDUCATION</div><h2>Computer science foundations. Advanced analytics.</h2></div><p>Academic preparation for software engineering, applied AI and data-driven problem solving.</p></div>
+<div class="edu-grid">
+<article class="edu-card"><div class="date">JAN 2025 — DEC 2026</div><h3>Master of Science in Analytics</h3><strong>Saint Louis University</strong><p>St. Louis, Missouri</p><div class="course-label">RELEVANT COURSEWORK</div><div class="tags"><span class="tag">Advanced Analytics</span><span class="tag">Information Retrieval</span><span class="tag">Evidence-Based Decision Making</span><span class="tag">Digital Investigations</span><span class="tag">Analytics Research Project</span></div></article>
+<article class="edu-card"><div class="date">JUN 2016 — APR 2020</div><h3>B.E. Computer Science and Engineering</h3><strong>R.M.K. College of Engineering and Technology</strong><p>Anna University · CGPA 8.14/10</p><div class="course-label">RELEVANT COURSEWORK</div><div class="tags"><span class="tag">Data Structures</span><span class="tag">Algorithms</span><span class="tag">Artificial Intelligence</span><span class="tag">Database Systems</span><span class="tag">Operating Systems</span><span class="tag">Computer Networks</span><span class="tag">Distributed Systems</span><span class="tag">Software Engineering</span></div></article>
+</div><p style="font-size:10px;color:#777f74;margin-top:14px">Please verify course titles against official transcripts before publishing.</p>
+</div></section>
+<section class="contact" id="contact"><div class="container"><div class="eyebrow">LET'S CONNECT</div><h2>Let's build something meaningful with AI.</h2><p>Open to AI Engineer, Applied AI, Agentic AI, Generative AI and Forward Deployed Engineering opportunities.</p><a class="btn" href="mailto:as.pornima@gmail.com">Email Poornima ↗</a><a class="btn secondary" href="https://www.linkedin.com/in/poornimaas/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn secondary" href="https://github.com/poornima1508" target="_blank" rel="noopener">GitHub ↗</a><p style="margin-top:18px">as.pornima@gmail.com</p></div></section>
+</main>
+<footer class="footer"><div class="container"><strong>POORNIMA / AI ENGINEERING</strong><span>© 2026 Poornima Anamaneni Sayeeswaran</span></div></footer>
 
-    <!-- Navigation Bar -->
-    <nav class="fixed top-0 left-0 right-0 z-50 bg-darkBg/90 backdrop-blur-md border-b border-gray-800/80">
-        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-            <a href="#" class="text-xl font-bold tracking-tight text-white hover:text-blue-400 transition font-mono">
-                Portfolio
-            </a>
-            <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-300">
-                <a href="#about" class="hover:text-blue-400 transition">About</a>
-                <a href="#expertise" class="hover:text-blue-400 transition">Expertise</a>
-                <a href="#projects" class="hover:text-blue-400 transition">Project</a>
-                <a href="#experience" class="hover:text-blue-400 transition">Experience</a>
-                <a href="#contact" class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white transition shadow-lg shadow-blue-500/20">Get in Touch</a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="min-h-screen flex items-center justify-center pt-24 pb-16 px-6 relative overflow-hidden">
-        <div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(59,130,246,0.1),transparent_60%)] pointer-events-none"></div>
-        <div class="max-w-5xl mx-auto text-center relative z-10">
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-semibold mb-6 uppercase tracking-wider">
-                <span class="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span> Available for Forward Deployed & AI Engineering Roles
-            </div>
-            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white mb-6">
-                Poornima Anamaneni Sayeeswaran
-            </h1>
-            <p class="text-xl sm:text-2xl font-medium gradient-text mb-6">
-                Forward Deployed AI Engineer | Integrating Complex Systems, LLMs & Mission-Critical RAG Architectures
-            </p>
-            <p class="max-w-3xl mx-auto text-gray-300 text-base sm:text-lg mb-10 leading-relaxed">
-                Bridging advanced Generative AI architectures with high-stakes enterprise environments. Specializing in rapid custom deployments, robust telemetry APIs, multi-agent workflow automation, and seamless cross-functional client engineering.
-            </p>
-            <div class="flex flex-wrap justify-center gap-4">
-                <a href="#projects" class="px-8 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-medium transition shadow-lg shadow-blue-600/30 flex items-center gap-2">
-                    <i class="fa-solid fa-code"></i> View Featured FDE Project
-                </a>
-                <a href="#contact" class="px-8 py-3.5 rounded-xl glass-card hover:bg-gray-800/80 text-white font-medium transition flex items-center gap-2">
-                    <i class="fa-regular fa-envelope"></i> Contact Me
-                </a>
-            </div>
-            <div class="mt-14 flex justify-center space-x-6 text-gray-400 text-xl">
-                <a href="https://www.linkedin.com/in/poornimaas" target="_blank" class="hover:text-blue-400 transition" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="https://github.com/poornima1508" target="_blank" class="hover:text-white transition" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                <a href="mailto:as.pornima@gmail.com" class="hover:text-cyan-400 transition" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="py-24 px-6 border-t border-gray-800/60">
-        <div class="max-w-5xl mx-auto">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl mb-4">Professional Profile</h2>
-                <div class="w-16 h-1 bg-blue-500 mx-auto rounded-full"></div>
-            </div>
-            <div class="grid md:grid-cols-2 gap-10 items-center">
-                <div class="glass-card p-8 rounded-2xl h-full flex flex-col justify-between">
-                    <div>
-                        <h3 class="text-xl font-semibold text-white mb-4 flex items-center gap-2">
-                            <i class="fa-solid fa-bullseye text-blue-400"></i> The FDE Value Proposition
-                        </h3>
-                        <p class="text-gray-300 leading-relaxed mb-4">
-                            As a Forward Deployed AI Engineer, I operate at the intersection of client stakeholders and core product engineering. I excel at taking cutting-edge AI models and adapting them into resilient, production-ready systems tailored to specific enterprise constraints across any industry.
-                        </p>
-                    </div>
-                    <p class="text-gray-300 leading-relaxed border-t border-gray-800 pt-4 mt-2">
-                        Backed by an <strong class="text-white">MS in Analytics from Saint Louis University</strong> and nearly 4 years of mission-critical enterprise consulting experience at Wipro, I deliver rapid prototyping, fault-tolerant backend integrations, and measurable operational optimization.
-                    </p>
-                </div>
-                <div class="space-y-6">
-                    <div class="glass-card p-6 rounded-xl flex items-start gap-4">
-                        <div class="p-3 bg-blue-500/10 text-blue-400 rounded-lg text-xl shrink-0"><i class="fa-solid fa-brain"></i></div>
-                        <div>
-                            <h4 class="text-white font-semibold mb-1">Applied AI & RAG Systems</h4>
-                            <p class="text-gray-300 text-sm leading-relaxed">Designing end-to-end retrieval-augmented generation pipelines, vector embeddings, multi-agent decision loops, and rigorous evaluation frameworks.</p>
-                        </div>
-                    </div>
-                    <div class="glass-card p-6 rounded-xl flex items-start gap-4">
-                        <div class="p-3 bg-cyan-500/10 text-cyan-400 rounded-lg text-xl shrink-0"><i class="fa-solid fa-network-wired"></i></div>
-                        <div>
-                            <h4 class="text-white font-semibold mb-1">Systems Integration & Telemetry</h4>
-                            <p class="text-gray-300 text-sm leading-relaxed">Building scalable backend services, asynchronous telemetry APIs, and robust data pipelines using FastAPI, Pydantic, and SQL.</p>
-                        </div>
-                    </div>
-                    <div class="glass-card p-6 rounded-xl flex items-start gap-4">
-                        <div class="p-3 bg-indigo-500/10 text-indigo-400 rounded-lg text-xl shrink-0"><i class="fa-solid fa-handshake-angle"></i></div>
-                        <div>
-                            <h4 class="text-white font-semibold mb-1">Cross-Functional Delivery</h4>
-                            <p class="text-gray-300 text-sm leading-relaxed">Direct experience driving UAT cycles, troubleshooting production bottlenecks, and translating complex business requirements into technical solutions.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Expertise / FDE Core Skills -->
-    <section id="expertise" class="py-24 px-6 bg-darkBg/50 border-t border-gray-800/60">
-        <div class="max-w-5xl mx-auto">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl mb-4">Core Technology Stack & FDE Competencies</h2>
-                <div class="w-16 h-1 bg-blue-500 mx-auto rounded-full"></div>
-            </div>
-            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-                <div class="glass-card p-5 rounded-xl text-center transition hover:-translate-y-1"><i class="fa-brands fa-python text-3xl text-blue-400 mb-3"></i><div class="font-medium text-white">Python / OOP</div></div>
-                <div class="glass-card p-5 rounded-xl text-center transition hover:-translate-y-1"><i class="fa-solid fa-network-wired text-3xl text-cyan-400 mb-3"></i><div class="font-medium text-white">LangChain & LLMs</div></div>
-                <div class="glass-card p-5 rounded-xl text-center transition hover:-translate-y-1"><i class="fa-solid fa-database text-3xl text-blue-500 mb-3"></i><div class="font-medium text-white">PostgreSQL & SQL</div></div>
-                <div class="glass-card p-5 rounded-xl text-center transition hover:-translate-y-1"><i class="fa-solid fa-bolt text-3xl text-yellow-400 mb-3"></i><div class="font-medium text-white">FastAPI & Pydantic</div></div>
-                <div class="glass-card p-5 rounded-xl text-center transition hover:-translate-y-1"><i class="fa-brands fa-aws text-3xl text-orange-400 mb-3"></i><div class="font-medium text-white">AWS & Terraform</div></div>
-                <div class="glass-card p-5 rounded-xl text-center transition hover:-translate-y-1"><i class="fa-solid fa-code-pull-request text-3xl text-purple-400 mb-3"></i><div class="font-medium text-white">REST APIs & JSON</div></div>
-                <div class="glass-card p-5 rounded-xl text-center transition hover:-translate-y-1"><i class="fa-brands fa-docker text-3xl text-blue-300 mb-3"></i><div class="font-medium text-white">Docker & Vector DBs</div></div>
-                <div class="glass-card p-5 rounded-xl text-center transition hover:-translate-y-1"><i class="fa-solid fa-people-arrows text-3xl text-teal-400 mb-3"></i><div class="font-medium text-white">UAT & Client Solutions</div></div>
-                <div class="glass-card p-5 rounded-xl text-center transition hover:-translate-y-1"><i class="fa-solid fa-terminal text-3xl text-indigo-400 mb-3"></i><div class="font-medium text-white">Git & CI/CD Pipelines</div></div>
-                <div class="glass-card p-5 rounded-xl text-center transition hover:-translate-y-1"><i class="fa-solid fa-server text-3xl text-green-400 mb-3"></i><div class="font-medium text-white">Telemetry & Monitoring</div></div>
-                <div class="glass-card p-5 rounded-xl text-center transition hover:-translate-y-1"><i class="fa-solid fa-cubes text-3xl text-pink-400 mb-3"></i><div class="font-medium text-white">Multi-Agent Systems</div></div>
-                <div class="glass-card p-5 rounded-xl text-center transition hover:-translate-y-1"><i class="fa-solid fa-chart-line text-3xl text-yellow-500 mb-3"></i><div class="font-medium text-white">Excel & Data Analytics</div></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Featured Project Section -->
-    <section id="projects" class="py-24 px-6 border-t border-gray-800/60">
-        <div class="max-w-5xl mx-auto">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl mb-4">Featured FDE Project</h2>
-                <div class="w-16 h-1 bg-blue-500 mx-auto rounded-full"></div>
-            </div>
-
-            <!-- Single Project Showcase Card -->
-            <div class="glass-card p-8 sm:p-10 rounded-2xl relative overflow-hidden">
-                <div class="absolute top-0 right-0 w-64 h-64 bg-blue-500/10 rounded-full blur-3xl pointer-events-none"></div>
-                
-                <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
-                    <span class="px-3 py-1 rounded-full bg-blue-500/20 text-blue-400 text-xs font-semibold uppercase tracking-wider">Enterprise Logistics & Telemetry AI</span>
-                    <span class="text-gray-400 text-sm font-mono"><i class="fa-solid fa-code-branch text-blue-400"></i> Python / FastAPI / PostgreSQL / Vector RAG</span>
-                </div>
-
-                <h3 class="text-2xl sm:text-3xl font-bold text-white mb-4">Cold-Chain Operations Copilot API</h3>
-                
-                <p class="text-gray-300 leading-relaxed mb-6 text-base sm:text-lg">
-                    An end-to-end, production-grade logistics and telemetry monitoring product engineered to solve perishable supply chain vulnerabilities. Combines real-time sensor ingestion, automated anomaly detection algorithms, and a vector RAG compliance context engine into a unified operational dashboard.
-                </p>
-
-                <div class="grid sm:grid-cols-2 gap-6 mb-8">
-                    <div class="bg-darkBg/60 p-5 rounded-xl border border-gray-800">
-                        <h4 class="text-blue-400 font-semibold mb-3 flex items-center gap-2"><i class="fa-solid fa-gears"></i> Technical Capabilities & Architecture</h4>
-                        <ul class="text-gray-300 text-sm space-y-2.5">
-                            <li class="flex items-start gap-2"><span class="text-blue-400 mt-0.5">•</span> Developed high-throughput RESTful endpoints using FastAPI with strict Pydantic data validation models.</li>
-                            <li class="flex items-start gap-2"><span class="text-blue-400 mt-0.5">•</span> Implemented real-time telemetry tracking and automated anomaly alerting for temperature excursions in transit.</li>
-                            <li class="flex items-start gap-2"><span class="text-blue-400 mt-0.5">•</span> Built a semantic Vector RAG context retrieval pipeline using vector embeddings to instantly surface regulatory compliance protocols.</li>
-                        </ul>
-                    </div>
-                    <div class="bg-darkBg/60 p-5 rounded-xl border border-gray-800">
-                        <h4 class="text-cyan-400 font-semibold mb-3 flex items-center gap-2"><i class="fa-solid fa-layer-group"></i> Engineering Toolchain & UI</h4>
-                        <ul class="text-gray-300 text-sm space-y-2.5">
-                            <li class="flex items-start gap-2"><span class="text-cyan-400 mt-0.5">•</span> <strong>Backend Storage:</strong> Relational schema management via PostgreSQL, SQLAlchemy, and optimized SQL querying.</li>
-                            <li class="flex items-start gap-2"><span class="text-cyan-400 mt-0.5">•</span> <strong>Interface:</strong> Responsive operational dashboard powered by Jinja2Templates and dynamic client-side rendering.</li>
-                            <li class="flex items-start gap-2"><span class="text-cyan-400 mt-0.5">•</span> <strong>Deployment Ready:</strong> Structured for containerized deployment with modular configuration management.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="flex flex-wrap items-center gap-4">
-                    <a href="https://github.com/poornima1508/cold-chain-logistics-fde-project" target="_blank" class="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-medium text-sm transition flex items-center gap-2 shadow-lg shadow-blue-600/20">
-                        <i class="fa-brands fa-github text-base"></i> View Project on GitHub
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Timeline -->
-    <section id="experience" class="py-24 px-6 bg-darkBg/50 border-t border-gray-800/60">
-        <div class="max-w-4xl mx-auto">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl mb-4">Professional Experience</h2>
-                <div class="w-16 h-1 bg-blue-500 mx-auto rounded-full"></div>
-            </div>
-            
-            <div class="space-y-8 border-l-2 border-blue-500/30 pl-6 ml-4 sm:ml-10">
-                <!-- Saint Louis University (Current) -->
-                <div class="relative">
-                    <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-blue-500 ring-4 ring-darkBg"></div>
-                    <div class="glass-card p-6 rounded-xl">
-                        <span class="text-xs font-semibold text-blue-400 uppercase tracking-wider">June 2025 – Present | St. Louis, MO</span>
-                        <h3 class="text-xl font-bold text-white mt-1">Student Worker - IT Asset Management</h3>
-                        <h4 class="text-gray-400 text-sm mb-4">Saint Louis University</h4>
-                        <ul class="text-gray-300 text-sm space-y-2">
-                            <li class="flex items-start gap-2"><span class="text-blue-400">•</span> Resolved 100% of peripheral, transfer, and computer-imaging tickets across the department via structured technical workflows.</li>
-                            <li class="flex items-start gap-2"><span class="text-blue-400">•</span> Maintained complete asset and inventory databases, cutting record-discrepancy incidents through rigorous standardized audits.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Excelerate Internship -->
-                <div class="relative">
-                    <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-blue-400 ring-4 ring-darkBg"></div>
-                    <div class="glass-card p-6 rounded-xl">
-                        <span class="text-xs font-semibold text-blue-400 uppercase tracking-wider">Feb 2025 – Mar 2025 · 2 mos | Remote, United States</span>
-                        <h3 class="text-xl font-bold text-white mt-1">Project Manager</h3>
-                        <h4 class="text-gray-400 text-sm mb-4">Excelerate · Internship</h4>
-                        <ul class="text-gray-300 text-sm space-y-2">
-                            <li class="flex items-start gap-2"><span class="text-blue-400">•</span> Analyzed campaign performance data in Excel to evaluate advertising effectiveness and financial impact, identifying trends that supported promotional decisions.</li>
-                            <li class="flex items-start gap-2"><span class="text-blue-400">•</span> Built Excel dashboards and visualizations translating campaign metrics into actionable insights, improving business reporting and decision-making.</li>
-                            <li class="flex items-start gap-2"><span class="text-blue-400">•</span> Presented data-driven findings through story-driven presentations, strengthening stakeholder decision-making.</li>
-                            <li class="flex items-start gap-2"><span class="text-blue-400">•</span> Tracked milestones and deliverables using project management workflows to ensure timely completion.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Wipro -->
-                <div class="relative">
-                    <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-cyan-400 ring-4 ring-darkBg"></div>
-                    <div class="glass-card p-6 rounded-xl">
-                        <span class="text-xs font-semibold text-cyan-400 uppercase tracking-wider">March 2021 – December 2024 | Chennai, India</span>
-                        <h3 class="text-xl font-bold text-white mt-1">Associate Consultant</h3>
-                        <h4 class="text-gray-400 text-sm mb-4">Wipro Limited</h4>
-                        <ul class="text-gray-300 text-sm space-y-2">
-                            <li class="flex items-start gap-2"><span class="text-cyan-400">•</span> <strong>Workflow Automation & Impact:</strong> Automated access-provisioning processes, successfully reducing monthly support tickets from 100+ to 10–15 (achieving an 85–90% workload reduction).</li>
-                            <li class="flex items-start gap-2"><span class="text-cyan-400">•</span> <strong>Infrastructure as Code:</strong> Accelerated AWS server rebuild cycles using Terraform, drastically cutting provisioning time from ~8 hours to under 3 hours.</li>
-                            <li class="flex items-start gap-2"><span class="text-cyan-400">•</span> <strong>API Testing & Integration:</strong> Validated complex REST API integrations and JSON payloads across enterprise systems using Postman.</li>
-                            <li class="flex items-start gap-2"><span class="text-cyan-400">•</span> <strong>Deployment & Stakeholder Management:</strong> Coordinated UAT cycles, release management, and zero-downtime production deployments while resolving operational blockers across ServiceNow, Jira, and Oracle ERP.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="py-24 px-6 border-t border-gray-800/60 relative">
-        <div class="max-w-3xl mx-auto text-center">
-            <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl mb-4">Let's Connect</h2>
-            <p class="text-gray-300 mb-8 text-base sm:text-lg">
-                I am actively seeking Forward Deployed AI Engineer, Applied AI, and Solutions Engineer roles. Let's discuss how I can bring technical ownership and rapid execution to your engineering team.
-            </p>
-            <div class="glass-card p-8 rounded-2xl inline-block w-full max-w-xl text-center">
-                <div class="text-xl font-semibold text-white mb-2">Poornima Anamaneni Sayeeswaran</div>
-                <div class="text-blue-400 mb-6 font-mono text-sm">as.pornima@gmail.com</div>
-                <div class="flex flex-wrap justify-center gap-4">
-                    <a href="mailto:as.pornima@gmail.com" class="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-medium transition flex items-center gap-2 shadow-lg shadow-blue-600/20">
-                        <i class="fa-solid fa-envelope"></i> Send Email
-                    </a>
-                    <a href="https://www.linkedin.com/in/poornimaas" target="_blank" class="px-6 py-3 rounded-xl glass-card hover:bg-gray-800 text-white font-medium transition flex items-center gap-2">
-                        <i class="fa-brands fa-linkedin"></i> Connect on LinkedIn
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="py-8 text-center text-gray-500 text-xs border-t border-gray-900">
-        <p>© 2026 Poornima Anamaneni Sayeeswaran. Built with Tailwind CSS & Hosted on GitHub Pages.</p>
-    </footer>
-
-</body>
-</html>
+<!-- Automatically opens on page visit. The launcher remains after the visitor closes it. -->
+<aside class="chat welcome" id="portfolio-chat" aria-label="Poornima AI portfolio assistant" aria-live="polite">
+<div class="chat-head"><div class="bot-avatar">P.</div><div><strong style="display:block;font-size:12px">Poornima AI</strong><span class="status">Portfolio assistant</span></div><button type="button" id="chat-close" aria-label="Close assistant">×</button></div>
+<div class="chat-body" id="chat-body"><div class="bubble"><strong>Hello! Welcome to my portfolio. 👋</strong><br><br>I'm Poornima AI. Choose a topic below to explore her experience, projects and engineering skills.</div></div>
+<div class="quick">
+<button type="button" data-question="Tell me about Poornima's AI engineering experience">About Poornima</button>
+<button type="button" data-question="Explain the Northstar architecture">Northstar architecture</button>
+<button type="button" data-question="What AI projects has Poornima built?">AI projects</button>
+<button type="button" data-question="What are her technical skills?">Technical skills</button>
+<button type="button" data-question="Why is Poornima a good AI Engineer candidate?">Why hire her?</button>
+<button type="button" data-expand>Ask a question +</button>
+</div>
+<form class="chat-input" id="chat-form"><input id="chat-text" placeholder="Ask about Poornima..." aria-label="Ask Poornima AI"><button type="submit">Send ↗</button></form>
+<div class="chat-note">Portfolio knowledge demo · No paid API · Scripted responses</div>
+</aside>
+<button class="chat-launch" id="chat-launch" type="button">✦ Chat with Poornima AI</button>
+<script>
+const chat=document.getElementById('portfolio-chat'),launch=document.getElementById('chat-launch'),chatBody=document.getElementById('chat-body');
+function closeChat(){chat.classList.remove('open');launch.style.display='block'}
+function openChat(){chat.style.display='block';requestAnimationFrame(()=>chat.classList.add('open'));launch.style.display='none'}
+document.getElementById('chat-close').addEventListener('click',closeChat);launch.addEventListener('click',openChat);
+document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>{}));
+function answer(q){if(!q.trim())return;chat.classList.remove("welcome");const u=document.createElement('div');u.className='bubble user';u.textContent=q;chatBody.appendChild(u);const s=q.toLowerCase();let reply;
+if(/northstar|invoice|approval|architecture/.test(s))reply="Northstar Finance Intelligence is an enterprise finance AI agent project. It uses LangGraph to orchestrate investigation steps and MCP tools to retrieve evidence. Its design includes FastAPI, PostgreSQL, role-based access, human approval, audit logging and rollback testing.";
+else if(/freshroute|cold.chain|logistics/.test(s))reply="FreshRoute is a cold-chain logistics operations copilot. It combines telemetry alerts, SOP retrieval, an LLM-assisted workflow and human review. It demonstrates applied AI and Forward Deployed Engineering principles.";
+else if(/infer|inference|gpu/.test(s))reply="InferScale is an in-progress, zero-cost inference engineering project exploring model serving, latency, throughput and resource trade-offs. Benchmark results will only be published after measurement and validation.";
+else if(/medchurn|medicaid/.test(s))reply="MedChurn Insights uses synthetic Medicaid renewal data for predictive modeling, validation and decision support. The final modeled dataset contains 30,000 episodes.";
+else if(/skill|technology|stack|fde/.test(s))reply="Poornima's technical toolkit includes Python, LangGraph, LangChain, MCP, FastAPI, RAG, FAISS, ChromaDB, PyTorch, PostgreSQL, SQL, AWS, Terraform, Jenkins, Docker, Kubernetes, Power BI and enterprise integration practices.";
+else if(/experience|wipro|slu|work/.test(s))reply="At Wipro, Poornima worked on enterprise insurance applications, REST API integrations, SQL and PL/SQL debugging, production reliability and AWS automation. At Saint Louis University, she worked on IT asset operations, hardware configuration and Power BI reporting.";
+else if(/education|degree|course/.test(s))reply="Poornima is completing an M.S. in Analytics at Saint Louis University (January 2025 to December 2026). She holds a B.E. in Computer Science and Engineering from R.M.K. College of Engineering and Technology, Anna University.";
+else if(/contact|email|linkedin/.test(s))reply="You can contact Poornima at as.pornima@gmail.com, connect on LinkedIn at linkedin.com/in/poornimaas, or explore github.com/poornima1508.";
+else if(/hire|fit|candidate/.test(s))reply="Poornima brings a combination of 3+ years of enterprise software engineering experience and hands-on AI development. At Wipro, she worked on enterprise insurance applications, REST APIs, SQL/PLSQL, production troubleshooting and AWS automation. This gave her a strong understanding of how reliable business-critical systems are built and maintained. She has applied that experience to AI through projects such as Northstar Finance Intelligence, where she developed agentic workflows with LangGraph, MCP, FastAPI, role-based access and auditability. Her other projects demonstrate RAG, LLM applications, machine learning, inference engineering and healthcare analytics. Her M.S. in Analytics at Saint Louis University further strengthens her foundation in data analysis and machine learning. What sets her apart is her ability to think beyond the model: connecting AI with APIs, data, permissions, testing and real business workflows. She is well suited for AI Engineer, Applied AI, Generative AI, Agentic AI and Forward Deployed Engineer opportunities.";
+else if(/project/.test(s))reply="Featured projects include Northstar Finance Intelligence, FreshRoute Logistics Copilot, InferScale, MedChurn Insights, Enterprise Knowledge Assistant, ClaimsPulse and ResearchGPT. The project section describes their goals, architecture and technologies.";
+else reply="I can help you explore Poornima's professional experience, AI projects, system architecture, technical skills, education and contact information. Try asking about Northstar, FreshRoute, her Wipro experience or her FDE capabilities.";
+const a=document.createElement('div');a.className='bubble';a.textContent=reply;chatBody.appendChild(a);chatBody.scrollTop=chatBody.scrollHeight}
+document.querySelectorAll('[data-question]').forEach(b=>b.addEventListener('click',()=>answer(b.dataset.question)));document.querySelector('[data-expand]').addEventListener('click',()=>{chat.classList.remove('welcome');document.getElementById('chat-text').focus()});
+document.getElementById('chat-form').addEventListener('submit',e=>{e.preventDefault();const input=document.getElementById('chat-text');answer(input.value);input.value=''});
+// Welcome popup on every fresh page visit, after a brief non-intrusive delay.
+window.addEventListener('load',()=>setTimeout(openChat,850));
+</script>
+</body></html>
